@@ -163,11 +163,6 @@ Browser (React 19 + Vite)
 Flagsmith Experimentation (managed warehouse + Bayesian engine) ─► Experiments results page
 ```
 
-- **No backend.** A static Vite build on Vercel. Flagsmith is the only service.
-- **Pure logic, tested:** `src/lib/stats.ts` (chance, credible interval, verdict, wiring checks), `src/lib/forecast.ts` (sample size), `src/lib/simulator.ts` (behaviour model, A/B and A/A).
-- **Runs with zero configuration:** with no key, a labelled demo mode replaces Flagsmith with a local 50/50 hash.
-- **Safe keys:** only the client-side environment key, which is public by design. `.env.local` is gitignored, and no server-side key is ever used.
-- **Accessible:** semantic sections, keyboard-friendly controls, `prefers-reduced-motion` respected.
 
 ## Run it locally
 
@@ -237,5 +232,5 @@ src/components/        Playground, SignupForm, Simulator, Dashboard, Charts, For
 
 <p align="center">
   <sub>Tideline, the product in the playground, is fictional. The signup form never stores or sends what you type.</sub><br/>
-  <sub>Built by Shambhavi for Toggle Wars · <a href="https://github.com/ShambhaviCode">GitHub</a> · <a href="LICENSE">MIT License</a></sub>
+  <sub>Built by Shambhavi  · <a href="https://github.com/ShambhaviCode">GitHub</a> · <a href="LICENSE">MIT License</a></sub>
 </p>
