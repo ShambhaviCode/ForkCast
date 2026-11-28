@@ -94,7 +94,7 @@ ForkCast puts one real experiment behind one Flagsmith multivariate flag, and wr
   <sub><b>Mobile:</b> responsive down to phone widths.</sub>
 </p>
 
-## Try it in 60 seconds (for judges)
+## Try it in 60 seconds 
 
 1. Open **[forkcast-kappa-ten.vercel.app](https://forkcast-kappa-ten.vercel.app)**. The header pill reads **Flagsmith live**.
 2. In the **Playground**, look at the flag inspector: the identity, `signup_form_variant`, the value Flagsmith served, and the form rendered from it. Click **New visitor identity** a few times and you'll land on both paths.
